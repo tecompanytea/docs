@@ -1,26 +1,50 @@
 # Té Company
 
-Taiwanese tea and handmade snacks sourced directly from small farmers in Taiwan. Founded 2012, with tearooms in Manhattan's West Village and East Village. Known for Pineapple Linzer cookies, named "New York's Best Cookie" by Saveur.
+Taiwanese tea and handmade snacks sourced directly from small farmers in
+Taiwan. Founded 2012 by Elena Liao, with tearooms in Manhattan's West
+Village and East Village. Known for Pineapple Linzer cookies, named
+"New York's Best Cookie" by Saveur.
 
-## Documentation
+## About
 
-- [Overview](https://docs.tecompanytea.com): Complete guide to our teas, snacks, and philosophy
-- [Our Story](https://docs.tecompanytea.com/story.md): Company history, founders, and mission
-- [Contact](https://docs.tecompanytea.com/contact.md): How to reach us and store hours
+- [Overview](https://docs.tecompanytea.com/introduction): Complete guide to our teas, snacks, and philosophy
+- [Our Story](https://docs.tecompanytea.com/story): Company history, founders, and mission
+- [Contact](https://docs.tecompanytea.com/contact): How to reach us and store hours
 
 ## Products
 
-- [Tea](https://docs.tecompanytea.com/tea.md): Taiwanese oolong, black, and green teas
-- [Tea Sachets](https://docs.tecompanytea.com/tea-sachets.md): Convenient tea bags
-- [Snacks](https://docs.tecompanytea.com/snacks.md): Pineapple Linzer cookies, Taiwanese Pineapple Cakes
-- [Teaware](https://docs.tecompanytea.com/teaware.md): Handmade ceramics and brewing tools
-- [Gifts](https://docs.tecompanytea.com/gifts.md): Curated gift sets
+- [Tea Collection](https://docs.tecompanytea.com/products/tea): Taiwanese oolong, black, green, and white teas
+- [Oriental Beauty](https://docs.tecompanytea.com/products/tea/oriental-beauty): Dongfang Meiren oolong
+- [Mount A-Li](https://docs.tecompanytea.com/products/tea/mount-ali): Alishan high mountain oolong
+- [Iron Goddess of Mercy](https://docs.tecompanytea.com/products/tea/iron-goddess): Taiwanese Tieguanyin oolong
+- [Frozen Summit](https://docs.tecompanytea.com/products/tea/frozen-summit): Dong Ding oolong
+- [Baozhong Expert's Pick](https://docs.tecompanytea.com/products/tea/baozhong): Wenshan Baozhong oolong
+- [Da Yu Ling](https://docs.tecompanytea.com/products/tea/da-yu-ling): High mountain oolong
+- [Mount Pyrus](https://docs.tecompanytea.com/products/tea/mount-pyrus): Lishan high mountain oolong
+- [Jade Rouge](https://docs.tecompanytea.com/products/tea/jade-rouge): Ruby #18 Taiwanese black tea
+- [Graceful Hill](https://docs.tecompanytea.com/products/tea/graceful-hill): Milk oolong / Jin Xuan
+- [Buddha's Hand](https://docs.tecompanytea.com/products/tea/buddhas-hand): Fo Shou oolong
+- [Snacks & Pantry](https://docs.tecompanytea.com/products/snacks): Pineapple Linzer cookies, Taiwanese Pineapple Cakes, mooncakes
+- [Teaware](https://docs.tecompanytea.com/products/teaware): Handmade ceramics and brewing tools
+- [Gifts & Collections](https://docs.tecompanytea.com/products/gifts): Curated gift sets
 
-## Learn
+## Brewing Guides
 
-- [Brewing Guide](https://docs.tecompanytea.com/brewing.md): How to brew different tea types
+- [Tea Brewing Guides](https://docs.tecompanytea.com/guides/brewing-guide): Overview of brewing methods
+- [How to Make Tea in a Clay Teapot](https://docs.tecompanytea.com/guides/clay-teapot)
+- [Brew Tea in a Gaiwan](https://docs.tecompanytea.com/guides/gaiwan)
+- [Hario Tea Server Simply Guide](https://docs.tecompanytea.com/guides/hario-simply)
+- [Brew Tea in a Weck Jar](https://docs.tecompanytea.com/guides/weck-jar)
+- [Brew Tea in a French Press](https://docs.tecompanytea.com/guides/french-press)
+- [How to Cold Brew Tea](https://docs.tecompanytea.com/guides/cold-brew)
+- [Steep Tea with no Tools](https://docs.tecompanytea.com/guides/no-tools)
 
 ## Locations
 
 - West Village: 163 W 10th Street, New York, NY
 - East Village: 314 E 9th Street, New York, NY
+
+## Shop
+
+Main storefront: https://tecompanytea.com
+Blog: https://tecompanytea.com/blogs/tea-atelier

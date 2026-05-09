@@ -28,7 +28,23 @@
           {
             "group": "Products",
             "pages": [
-              "products/tea",
+              {
+                "group": "Tea",
+                "root": "products/tea",
+                "expanded": true,
+                "pages": [
+                  "products/tea/oriental-beauty",
+                  "products/tea/mount-ali",
+                  "products/tea/iron-goddess",
+                  "products/tea/frozen-summit",
+                  "products/tea/baozhong",
+                  "products/tea/da-yu-ling",
+                  "products/tea/mount-pyrus",
+                  "products/tea/jade-rouge",
+                  "products/tea/graceful-hill",
+                  "products/tea/buddhas-hand"
+                ]
+              },
               "products/snacks",
               "products/teaware",
               "products/gifts"
@@ -53,6 +69,10 @@
   },
   "navbar": {
     "links": [
+      {
+        "label": "LLMs",
+        "href": "/llms.txt"
+      },
       {
         "label": "Contact",
         "href": "mailto:hello@tecompanytea.com"
